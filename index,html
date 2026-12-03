@@ -10,6 +10,12 @@
     <header>
         <h1>Summisura CS (Summisura Cecchi Style)</h1>
         <h2>L'eleganza sartoriale cucita sulle tue idee</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="prodotti.html">Catalogo Prodotti</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main>
@@ -31,6 +37,7 @@
                 <li>Completo nero classico</li>
                 <li>Completo blu notte</li>
             </ul>
+            <p><a href="prodotti.html">Scopri tutti i prodotti nel catalogo completo</a></p>
         </section>
 
         <section>
