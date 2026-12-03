@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summisura CS - Abiti Sartoriali su Misura</title>
+</head>
+<body>
+
+    <header>
+        <h1>Summisura CS (Summisura Cecchi Style)</h1>
+        <h2>L'eleganza sartoriale cucita sulle tue idee</h2>
+    </header>
+
+    <main>
+        <section>
+            <h2>Chi Siamo</h2>
+            <p>
+                Summisura CS (Summisura Cecchi Style) è un'azienda del settore abbigliamento specializzata nella creazione di completi sartoriali fatti su misura. 
+                Ci rivolgiamo a tutte le persone in cerca di abiti particolari che desiderano personalizzare ogni dettaglio del proprio stile. 
+                I nostri prodotti si collocano in una fascia di prezzo medio-alta, offrendo tessuti pregiati e una lavorazione artigianale di grande qualità. 
+                Il nostro punto di forza è la totale libertà di scelta: il cliente decide colore, misure, taglio e tessuto, e noi realizziamo l'abito seguendo le sue istruzioni. 
+                Operiamo sia attraverso il nostro negozio fisico per offrire una consulenza diretta, sia tramite il nostro shop online per raggiungere comodamente ogni cliente.
+            </p>
+        </section>
+
+        <section>
+            <h2>I nostri prodotti</h2>
+            <ul>
+                <li>Completo Smoking</li>
+                <li>Completo nero classico</li>
+                <li>Completo blu notte</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Perché scegliere noi</h2>
+            <ul>
+                <li><strong>Personalizzazione totale:</strong> puoi scegliere ogni particolare del tuo abito, dal tessuto ai bottoni fino alle misure esatte.</li>
+                <li><strong>Qualità sartoriale:</strong> utilizziamo materiali selezionati di fascia medio-alta per garantire eleganza e durata nel tempo.</li>
+                <li><strong>Doppio canale di vendita:</strong> puoi acquistare comodamente online oppure venire nel nostro negozio fisico per una consulenza su misura.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Summisura CS (Summisura Cecchi Style) - Vendita Online e in Negozio</p>
+    </footer>
+
+</body>
+</html>
